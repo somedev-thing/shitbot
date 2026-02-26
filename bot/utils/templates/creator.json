@@ -1,0 +1,146 @@
+{
+  "roles": [
+    {
+      "name": "🎥 Creator",
+      "color": 15158332,
+      "permissions": {"administrator": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🛡️ Head Mod",
+      "color": 10181046,
+      "permissions": {
+        "manage_guild": true,
+        "manage_roles": true,
+        "manage_channels": true,
+        "kick_members": true,
+        "ban_members": true
+      },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🔨 Mod",
+      "color": 3447003,
+      "permissions": {"manage_messages": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "💎 Twitch Sub / YouTube Member",
+      "color": 15844367,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "👋 Follower / Subscriber",
+      "color": 3066993,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "📌 INFO",
+      "permissions": {
+        "@everyone": {"send_messages": false}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "rules",
+          "topic": "Server rules",
+          "is_rules": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "announcements",
+          "topic": "Stream/Video announcements",
+          "is_updates": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "socials",
+          "topic": "Links to my socials",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "💬 COMMUNITY",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "general",
+          "topic": "General chat",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "stream-chat",
+          "topic": "Chat during live streams!",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "content-ideas",
+          "topic": "Suggest ideas for videos/streams",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "memes",
+          "topic": "Memes",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "💎 VIP SUBSCRIBERS",
+      "permissions": {
+        "@everyone": {"view_channel": false},
+        "💎 Twitch Sub / YouTube Member": {"view_channel": true}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "sub-chat",
+          "topic": "Exclusive chat for subs!",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Sub Voice",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🎙️ VOICE",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "voice",
+          "name": "Lounge",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Gaming 1",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Gaming 2",
+          "sync_permissions": true
+        }
+      ]
+    }
+  ]
+}

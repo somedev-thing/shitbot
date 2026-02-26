@@ -1,0 +1,120 @@
+{
+  "roles": [
+    {
+      "name": "🤡 Meme Lord (Owner)",
+      "color": 16738740,
+      "permissions": {"administrator": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "👮 Meme Police (Admin)",
+      "color": 1999039,
+      "permissions": {
+        "manage_guild": true,
+        "manage_roles": true,
+        "manage_channels": true,
+        "kick_members": true,
+        "ban_members": true
+      },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🧹 Janitor (Mod)",
+      "color": 3329330,
+      "permissions": {"manage_messages": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🔥 Certified Dank",
+      "color": 16729344,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🐸 Normie",
+      "color": 8421504,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "📜 THE CONSTITUTION",
+      "permissions": {
+        "@everyone": {"send_messages": false}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "rules",
+          "topic": "Don't break 'em",
+          "is_rules": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "announcements",
+          "topic": "Important stuff",
+          "is_updates": true,
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🔥 MEME CENTRAL",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "general",
+          "topic": "Talk about stuff",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "dank-memes",
+          "topic": "Post memes here",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "shitposting",
+          "topic": "Absolute garbage only",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "tiktok-reels",
+          "topic": "Short form brain rot",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🎙️ YELLING",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "voice",
+          "name": "Screaming Room 1",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Screaming Room 2",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "AFK",
+          "sync_permissions": true
+        }
+      ]
+    }
+  ]
+}

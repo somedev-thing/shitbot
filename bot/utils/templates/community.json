@@ -1,0 +1,161 @@
+{
+  "roles": [
+    {
+      "name": "👑 Founder",
+      "color": 10181046,
+      "permissions": {"administrator": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🛡️ Manager",
+      "color": 15158332,
+      "permissions": {
+        "manage_guild": true,
+        "manage_roles": true,
+        "manage_channels": true,
+        "kick_members": true,
+        "ban_members": true
+      },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🔨 Moderator",
+      "color": 3447003,
+      "permissions": {"manage_messages": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🎉 Server Booster",
+      "color": 15844367,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "👋 Member",
+      "color": 3066993,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "👋 WELCOME",
+      "permissions": {
+        "@everyone": {"send_messages": false}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "welcome",
+          "topic": "Welcome new members!",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "rules",
+          "topic": "Server rules",
+          "is_rules": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "announcements",
+          "topic": "Important announcements",
+          "is_updates": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "roles",
+          "topic": "Self-assignable roles",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "💬 CHAT",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "general",
+          "topic": "General discussion",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "media",
+          "topic": "Pictures and videos",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "bot-commands",
+          "topic": "Use bot commands here",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "memes",
+          "topic": "Funny pictures",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🎨 HOBBIES",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "gaming",
+          "topic": "Gaming talk",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "music",
+          "topic": "Share your favorite tunes",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "art",
+          "topic": "Share your art",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🔊 VOICE",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "voice",
+          "name": "Lounge",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Gaming",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Music",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "AFK",
+          "sync_permissions": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "roles": [
+    {
+      "name": "👑 Owner",
+      "color": 16711680,
+      "permissions": {"administrator": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🛡️ Head Admin",
+      "color": 16747520,
+      "permissions": {
+        "manage_guild": true,
+        "manage_roles": true,
+        "manage_channels": true,
+        "kick_members": true,
+        "ban_members": true
+      },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🔨 Moderator",
+      "color": 16766720,
+      "permissions": {
+        "manage_messages": true,
+        "kick_members": true
+      },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🛠️ Developer",
+      "color": 65280,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🌟 VIP",
+      "color": 65535,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "🎮 Player",
+      "color": 255,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "📌 INFORMATION",
+      "permissions": {
+        "@everyone": {"send_messages": false, "add_reactions": false}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "rules",
+          "topic": "Server rules and guidelines",
+          "is_rules": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "announcements",
+          "topic": "Server announcements",
+          "is_updates": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "game-updates",
+          "topic": "Roblox game updates",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "💬 COMMUNITY",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "general",
+          "topic": "General chat",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "commands",
+          "topic": "Bot commands",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "media",
+          "topic": "Share your screenshots and videos",
+          "sync_permissions": true
+        },
+        {
+          "type": "forum",
+          "name": "suggestions",
+          "topic": "Game and server suggestions",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🎮 GAMING",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "looking-for-group",
+          "topic": "Find people to play with",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Gaming VC 1",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Gaming VC 2",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Gaming VC 3",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🛠️ DEVELOPMENT",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "dev-announcements",
+          "topic": "Developer news",
+          "permissions": {
+             "@everyone": {"send_messages": false},
+             "🛠️ Developer": {"send_messages": true}
+          },
+          "sync_permissions": false
+        },
+        {
+          "type": "text",
+          "name": "sneak-peeks",
+          "topic": "Upcoming game features",
+          "permissions": {
+             "@everyone": {"send_messages": false},
+             "🛠️ Developer": {"send_messages": true}
+          },
+          "sync_permissions": false
+        },
+        {
+          "type": "text",
+          "name": "bug-reports",
+          "topic": "Report game bugs here",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🛡️ STAFF AREA",
+      "permissions": {
+        "@everyone": {"view_channel": false},
+        "🔨 Moderator": {"view_channel": true},
+        "🛡️ Head Admin": {"view_channel": true}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "staff-chat",
+          "topic": "Private staff discussion",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "bot-logs",
+          "topic": "Moderation logs",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Staff Meeting",
+          "sync_permissions": true
+        }
+      ]
+    }
+  ]
+}

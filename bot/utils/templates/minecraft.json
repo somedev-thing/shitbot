@@ -1,0 +1,169 @@
+{
+  "roles": [
+    {
+      "name": "👑 Server Owner",
+      "color": 9109504,
+      "permissions": {"administrator": true},
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🛡️ Admin",
+      "color": 16729344,
+      "permissions": {
+        "manage_guild": true,
+        "manage_roles": true,
+        "manage_channels": true,
+        "kick_members": true,
+        "ban_members": true
+      },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🔨 Mod",
+      "color": 16753920,
+      "permissions": {
+        "manage_messages": true,
+        "kick_members": true
+      },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "💎 VIP",
+      "color": 65535,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⛏️ Player",
+      "color": 9055202,
+      "permissions": {},
+      "hoist": true,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "📌 INFO",
+      "permissions": {
+        "@everyone": {"send_messages": false, "add_reactions": false}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "welcome",
+          "topic": "Welcome to the server!",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "rules",
+          "topic": "Server rules",
+          "is_rules": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "announcements",
+          "topic": "Server announcements",
+          "is_updates": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "server-info",
+          "topic": "IP and connection info",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "💬 MAIN CHAT",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "general",
+          "topic": "General chat",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "screenshots",
+          "topic": "Show off your builds",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "memes",
+          "topic": "Minecraft memes",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "bot-commands",
+          "topic": "Bot sandbox",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🕹️ FACTIONS/SURVIVAL",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "trading",
+          "topic": "In-game trading",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "recruitment",
+          "topic": "Recruit for your faction/town",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "General VC 1",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "General VC 2",
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "🛡️ STAFF",
+      "permissions": {
+        "@everyone": {"view_channel": false},
+        "🔨 Mod": {"view_channel": true},
+        "🛡️ Admin": {"view_channel": true}
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "staff-chat",
+          "topic": "Staff only",
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "tickets",
+          "topic": "Support tickets",
+          "sync_permissions": true
+        },
+        {
+          "type": "voice",
+          "name": "Staff Lounge",
+          "sync_permissions": true
+        }
+      ]
+    }
+  ]
+}

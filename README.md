@@ -68,9 +68,75 @@ In your Discord server, type the following command:
 - **template:** Pick the type of server you want to create (e.g., `roblox`, `minecraft`, `memes`, `community`, `creator`).
 - **destroy:** Choose `True` if you want the bot to **delete all existing channels, categories, and roles** before building the new template. Choose `False` to just add the new template alongside your existing setup.
 
+### Creating Custom Templates
+
+You can easily create custom templates! Just add a new `.json` file to the `bot/utils/templates/` folder and restart the bot.
+
+Here is a basic example of the required JSON structure (`example.json`):
+
+```json
+{
+  "roles": [
+    {
+      "name": "Owner",
+      "color": 16711680,
+      "permissions": { "administrator": true },
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "Member",
+      "color": 8421504,
+      "permissions": {},
+      "hoist": false,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "INFO",
+      "permissions": {
+        "@everyone": { "send_messages": false }
+      },
+      "channels": [
+        {
+          "type": "text",
+          "name": "rules",
+          "is_rules": true,
+          "sync_permissions": true
+        },
+        {
+          "type": "text",
+          "name": "announcements",
+          "is_updates": true,
+          "sync_permissions": true
+        }
+      ]
+    },
+    {
+      "name": "CHAT",
+      "permissions": {},
+      "channels": [
+        {
+          "type": "text",
+          "name": "general",
+          "sync_permissions": true
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Important Configuration Key:**
+
+- `@everyone`: Maps to the default `@everyone` role for standard server permissions.
+- `sync_permissions`: Set to `true` if you want the channel to inherit the permissions of the category.
+- `is_rules` and `is_updates`: If the bot succeeds in setting up a Community Server, it will map these channels internally to the Discord UI's Rules & Updates dropdowns automatically.
+
 ### Note on Permissions
 
-You **must** have the `Manage Server` permission in the Discord server to run this command.
+You **must** have the `Manage Server` permission in the Discord server to run this command. Ensure all 3 **Privileged Gateway Intents** (Presence Intent, Server Members Intent, Message Content Intent) are activated on the Discord Developer Portal.
 
 ---
 

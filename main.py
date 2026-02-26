@@ -1,7 +1,20 @@
 import discord
 from discord.ext import commands
 import os
+import logging
 from dotenv import load_dotenv
+
+# Setup Logging
+logger = logging.getLogger('discord')
+logger.setLevel(logging.INFO)
+handler = logging.FileHandler(filename='bot.log', encoding='utf-8', mode='w')
+handler.setFormatter(logging.Formatter('%(asctime)s:%(levelname)s:%(name)s: %(message)s'))
+logger.addHandler(handler)
+
+# Add console handler for important logs
+console_handler = logging.StreamHandler()
+console_handler.setFormatter(logging.Formatter('%(asctime)s:%(levelname)s:%(message)s'))
+logger.addHandler(console_handler)
 
 load_dotenv()
 
@@ -26,13 +39,26 @@ class ServerBuilderBot(commands.Bot):
             if filename.endswith('.py'):
                 await self.load_extension(f'bot.cogs.{filename[:-3]}')
         
-        # Sync slash commands
-        await self.tree.sync()
-        print(f"Synced slash commands for {self.user}")
+        # Sync slash commands globally
+        try:
+            synced = await self.tree.sync()
+            logger.info(f"Synced {len(synced)} command(s) globally for {self.user}")
+        except Exception as e:
+            logger.error(f"Failed to sync commands: {e}")
 
     async def on_ready(self):
-        print(f'Logged in as {self.user} (ID: {self.user.id})')
-        print('------')
+        ascii_art = r"""
+   _____  ____  _____  ________      __
+  / ____|/ __ \|  __ \|  ____\ \    / /
+ | (___ | |  | | |  | | |__   \ \  / / 
+  \___ \| |  | | |  | |  __|   \ \/ /  
+  ____) | |__| | |__| | |____   \  /   
+ |_____/ \____/|_____/|______|   \/    
+        """
+        # Print ASCII art in yellow (\033[38;2;255;181;51m is similar to #ffb533)
+        print(f"\033[38;2;255;181;51m{ascii_art}\033[0m")
+        logger.info(f'Logged in as {self.user} (ID: {self.user.id})')
+        logger.info('------')
 
 bot = ServerBuilderBot()
 
